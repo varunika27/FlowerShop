@@ -1,0 +1,218 @@
+.care-tips-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #ffffff;
+  border: 2px solid #e2e8f0;
+  border-radius: 18px;
+  width: 95vw;
+  max-width: 540px;
+  max-height: 92vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 40px 0 rgba(80, 0, 120, 0.18), 0 1.5px 8px 0 rgba(80,0,120,0.10);
+  z-index: 9999;
+  padding: 24px 18px;
+}
+
+.modal-header {
+  padding: 24px 30px;
+  border-bottom: 2px solid #f0fdf4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+  border-radius: 16px 16px 0 0;
+}
+
+.modal-header h2 {
+  margin: 0;
+  color: #166534;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  color: #6b7280;
+  padding: 4px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.close-btn:hover {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.tabs {
+  display: flex;
+  background: #f9fafb;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 16px 24px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  color: #6b7280;
+  transition: all 0.3s ease;
+  border-bottom: 3px solid transparent;
+}
+
+.tabs button.active {
+  color: #059669;
+  border-bottom-color: #059669;
+  background: white;
+}
+
+.tabs button:hover:not(.active) {
+  color: #374151;
+  background: #f3f4f6;
+}
+
+.tab-content {
+  padding: 30px;
+}
+
+.care-tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.care-section {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 20px;
+  border-left: 4px solid #10b981;
+}
+
+.care-section h3 {
+  margin: 0 0 16px 0;
+  color: #1f2937;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.care-section ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.care-section li {
+  padding: 8px 0;
+  color: #4b5563;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+}
+
+.care-section li::before {
+  content: "✓";
+  color: #10b981;
+  font-weight: bold;
+  margin-right: 8px;
+  font-size: 16px;
+}
+
+.seasonal-guide {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.season-card {
+  background: linear-gradient(135deg, #ffffff 0%, #f9fafb 100%);
+  border-radius: 12px;
+  padding: 24px;
+  border: 2px solid #e5e7eb;
+  transition: all 0.3s ease;
+}
+
+.season-card:hover {
+  border-color: #d1fae5;
+  box-shadow: 0 4px 20px rgba(16, 185, 129, 0.1);
+  transform: translateY(-2px);
+}
+
+.season-card h3 {
+  margin: 0 0 12px 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.season-flowers {
+  margin: 0 0 12px 0;
+  color: #059669;
+  font-size: 14px;
+}
+
+.season-care {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.modal-footer {
+  padding: 20px 30px;
+  background: #f9fafb;
+  border-top: 1px solid #e5e7eb;
+  border-radius: 0 0 16px 16px;
+  text-align: center;
+}
+
+.modal-footer p {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .care-tips-modal {
+    width: 95%;
+    margin: 20px auto;
+  }
+  
+  .modal-header {
+    padding: 20px;
+  }
+  
+  .modal-header h2 {
+    font-size: 20px;
+  }
+  
+  .tab-content {
+    padding: 20px;
+  }
+  
+  .care-tips-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .seasonal-guide {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  
+  .care-section {
+    padding: 16px;
+  }
+  
+  .season-card {
+    padding: 20px;
+  }
+}
